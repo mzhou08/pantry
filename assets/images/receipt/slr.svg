@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="144" viewBox="0 0 22 16" shape-rendering="crispEdges">
+  <g fill="#2B2720">
+    <!-- Prism, shutter and advance dial -->
+    <path d="M9 0h4v1H9z M8 1h1v1H8z M13 1h1v1h-1z M7 2h1v2H7z M14 2h1v2h-1z
+             M2 2h2v1H2z M17 2h3v1h-3z M10 2h2v1h-2z"/>
+    <!-- Top plate, sides and base -->
+    <path d="M1 3h6v1H1z M15 3h6v1h-6z M0 4h1v11H0z M21 4h1v11h-1z M1 15h20v1H1z
+             M1 6h6v1H1z M15 6h6v1h-6z M1 13h7v1H1z M14 13h7v1h-7z"/>
+    <!-- Left handgrip with a narrow highlight -->
+    <path d="M1 7h3v1H1z M1 8h1v4H1z M3 8h2v4H3z M1 12h3v1H1z"/>
+    <!-- Stepped lens barrel -->
+    <path d="M9 4h4v1H9z M8 5h1v1H8z M13 5h1v1h-1z M7 6h1v1H7z M14 6h1v1h-1z
+             M6 7h1v4H6z M15 7h1v4h-1z M7 11h1v1H7z M14 11h1v1h-1z
+             M8 12h1v1H8z M13 12h1v1h-1z M9 13h4v1H9z"/>
+    <!-- Leave a stepped reflection in the glass -->
+    <path d="M10 6h2v1h-2z M9 7h1v1H9z M12 7h1v1h-1z M8 8h1v1H8z M10 8h4v1h-4z
+             M8 9h6v1H8z M9 10h4v1H9z M10 11h2v1h-2z"/>
+  </g>
+</svg>

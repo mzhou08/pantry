@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="144" viewBox="0 0 22 16" shape-rendering="crispEdges">
+  <g fill="#2B2720">
+    <!-- Tilted print behind the landscape -->
+    <path d="M0 4h3v1H0z M3 3h3v1H3z M6 2h3v1H6z M9 1h3v1H9z M12 0h3v1h-3z
+             M15 1h1v2h-1z M0 5h1v2H0z M1 7h1v3H1z M2 10h1v3H2z M3 13h1v2H3z M4 14h2v1H4z"/>
+    <path d="M3 6h2v2H3z M4 11h1v2H4z M5 10h1v3H5z"/>
+    <path fill-rule="evenodd" d="M6 3h16v13H6z M7 4v11h14V4z"/>
+    <!-- Sun and two peaks -->
+    <path d="M9 6h2v2H9z M7 12h1v2H7z M8 11h1v3H8z M9 10h2v4H9z M11 11h1v3h-1z
+             M12 10h1v4h-1z M13 9h1v5h-1z M14 8h1v6h-1z M15 7h2v7h-2z
+             M17 8h1v6h-1z M18 9h1v5h-1z M19 10h1v4h-1z M20 11h1v3h-1z"/>
+  </g>
+</svg>

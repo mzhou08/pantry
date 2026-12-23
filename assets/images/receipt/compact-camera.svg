@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="117" viewBox="0 0 17 13" shape-rendering="crispEdges">
+  <g fill="#2B2720">
+    <!-- Stepped body and finder -->
+    <path d="M2 0h3v1H2z M1 1h6v1H1z M7 0h9v1H7z M0 2h1v10H0z M16 1h1v11h-1z
+             M12 2h3v1h-3z M1 5h4v1H1z M12 5h4v1h-4z M1 12h15v1H1z"/>
+    <!-- Centered lens ring and glass -->
+    <path d="M7 3h3v1H7z M5 4h2v1H5z M10 4h2v1h-2z M4 5h1v5H4z M12 5h1v5h-1z
+             M5 10h2v1H5z M10 10h2v1h-2z M7 11h3v1H7z
+             M7 5h3v1H7z M6 6h5v3H6z M7 9h3v1H7z"/>
+  </g>
+</svg>
